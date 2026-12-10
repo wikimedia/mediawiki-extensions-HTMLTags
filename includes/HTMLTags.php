@@ -47,6 +47,13 @@ class HTMLTags {
 
 			if ( in_array( $key, $wgHTMLTagsAttributes[$tagName] ) ) {
 				$value = $parser->replaceVariables( $value, $frame );
+
+				// Mostly used to prevent JavaScript injection in <a href=... values.
+				$simplifiedValue = preg_replace( '/\s+/', '', strtolower( html_entity_decode( $value ) ) );
+				if ( str_contains( $simplifiedValue, 'javascript:' ) ) {
+					continue;
+				}
+
 				// Prevent JS injection into, for instance,
 				// the "href" attribute.
 				$value = htmlspecialchars( $value, ENT_QUOTES );
