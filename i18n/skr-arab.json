@@ -1,0 +1,10 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"htmltags-desc": "پہلے توں متعین سیٹ توں HTML ٹیگ ݙکھاوݨ دی اجازت ݙیندے",
+	"htmltags-notagname": "ایں ٹیگ کیتے \"tagname\" خاصیت مقرر کرݨی پوسے۔",
+	"htmltags-unsupportedtag": "<htmltag> کیتے ٹیگ ناں کائنی سہارا ݙتا ڳیا: $1"
+}
